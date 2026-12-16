@@ -31,34 +31,41 @@ You should have a folder structure like this:
 {: .language-bash}
 ### Commands to clone the code
 ~~~
-source /cvmfs/cms.cern.ch/cmsset_default.csh
-mkdir -P ~/nobackup/cmsdas/EGamma
-cd ~/nobackup/cmsdas/EGamma
-git clone git@github.com:FNALLPC/EGammaDAS.git
+cd nobackup
+git clone https://github.com/FNALLPC/EGammaDAS.git cmsdas2027/EGammaShortEx
+cd cmsdas2027/EGammaShortEx
+
 # this gives you permission to read CMS data via xrootd
 voms-proxy-init --voms cms --valid 100:00 
 ~~~
 {: .language-bash}
-### Getting jupyter notebook from LCG software
+### Set up the environment using LCG
 
 The following commands one has to do it *everytime you log in into a new session*. They load the environment and the packages needed for the exercises and open a jupyter notebook:
 ~~~
+source /cvmfs/cms.cern.ch/cmsset_default.sh
 source {{ site.LCG_path }} 
-jupyter notebook --no-browser --port=8XXX --ip 127.0.0.1
+unset PYTHONHOME
+~~~
+{: .language-bash}
+
+### Start the jupyter session
+~~~
+jupyter notebook --no-browser --port 8xxx
 ~~~
 {: .language-bash}
 
 > ## Remember
-> The port number `8888` needs to match the port number you log-in to `cmslpc`.
+> The port number `8XXX` needs to match the port number you log-in to `cmslpc`.
 > 
-> If someone has taken the `8888` port on the cmslpc node, you will need to use another one. 
+> If someone has taken the `8XXX` port on the cmslpc node, you will need to use another one. 
 {: .callout}
 
 If those two lines are running sucessfully, you should see something like this:
 ~~~
 [I 08:22:45.871 NotebookApp] Serving notebooks from local directory: /uscms_data/d2/pivarski/CMSSW_9_0_0_pre6/src
 [I 08:22:45.871 NotebookApp] 0 active kernels 
-[I 08:22:45.871 NotebookApp] The Jupyter Notebook is running at: http://localhost:8888/?token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+[I 08:22:45.871 NotebookApp] The Jupyter Notebook is running at: http://localhost:8XXX/?token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 [I 08:22:45.871 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 [C 08:22:45.873 NotebookApp] 
     
