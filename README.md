@@ -2,6 +2,7 @@ EGamma exercise
 ---------------
 This exercise provdes an introduction to CMS electron and photon objects. It is used as part of:
 
+ - [CMSDAS 2026](https://github.com/FNALLPC/EGammaDAS/tree/2026)
  - [CMSDAS 2025](https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideCMSDataAnalysisSchoolLPC2025ShortExEGamma)
  - [CMSDAS 2024](https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideCMSDataAnalysisSchoolLPC2024EGammaShortExercise)
  - [CMSDAS 2023](https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideCMSDataAnalysisSchoolLPC2023EGammaShortExercise)
@@ -18,8 +19,8 @@ ssh USERNAME@cmslpc-el9.fnal.gov -L8xxx:localhost:8xxx
 
 # create a working directory and clone the repo
 cd nobackup # if this symlink does not exist, look for /uscms_data/d1/$USER
-git clone --branch 2026 https://github.com/FNALLPC/EGammaDAS.git cmsdas2026/EGammaShortEx
-cd cmsdas2026/EGammaShortEx
+git clone --branch 2027 https://github.com/FNALLPC/EGammaDAS.git cmsdas2027/EGammaShortEx
+cd cmsdas2027/EGammaShortEx
 
 # setup environment for jupyter notebook 
 source /cvmfs/cms.cern.ch/cmsset_default.sh
