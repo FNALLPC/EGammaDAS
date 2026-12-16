@@ -1,6 +1,6 @@
 ---
 title: "Exercise"
-teaching: 30
+teaching: 45
 exercises: 0
 objectives:
 ---
