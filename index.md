@@ -42,8 +42,8 @@ This page is mainly for planning and reference. It is okay to skim the day of.
 >  
 > #### All Facilitators  
 > * [Suman Das Gupta](#facilitators), ADD INSTITUTION ([ADD EMAIL](mailto:<email>))
-> * [Wesley Terrill](#facilitators), Univeristy of Buffalo ([ADD EMAIL](mailto:<email>))
-> * [Samuel Bein](#facilitators), ADD INSTITUTION ([ADD EMAIL<](mailto:<email>)) 
+> * [Wesley Terrill](#facilitators), Univeristy of Buffalo ([wterrill@buffalo.edu](mailto:wterrill@buffalo.edu))
+> * [Samuel Bein](#facilitators), Universität Hamburg ([ADD EMAIL](mailto:<email>)) 
 > * [Grace Cummings](#facilitators), FNAL ([gcumming@fnal.gov](mailto:gcumming@fnal.gov)) 
 > * [Chiara Amendola](#facilitators), ADD INSTITUTION ([ADD EMAIL](mailto:<email>)) 
 {: .testimonial}
